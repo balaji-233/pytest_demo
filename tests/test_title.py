@@ -9,7 +9,7 @@ import time
 #from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 
-@pytest.fixture(scope="class")
+@pytest.fixture
 def driver():
     options = Options()
     options.add_argument("--headless")  # Run Chrome in headless mode
